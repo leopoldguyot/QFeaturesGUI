@@ -13,7 +13,8 @@ object or as a path to an `.rds` file containing one.
 processQFeatures(
   qfeatures,
   initialSets = seq_along(qfeatures),
-  prefilledSteps = c("sample_filtering", "feature_filtering")
+  prefilledSteps = c("sampleFiltering", "featureFiltering", "missingValuesFeatures",
+    "missingValuesSamples", "normalisation", "aggregation", "join", "aggregation")
 )
 ```
 
@@ -38,12 +39,12 @@ processQFeatures(
 
   A character vector specifying the initial workflow steps to display
   when the application launches. Steps must be provided using their
-  internal identifiers (e.g. `"sample_filtering"`,
-  `"feature_filtering"`, `"normalisation"`).
+  internal identifiers (e.g. `"sampleFiltering"`, `"featureFiltering"`,
+  `"normalisation"`).
 
 ## Value
 
-The processQFeatures shiny application.
+The processQFeatures Shiny application.
 
 ## Details
 
